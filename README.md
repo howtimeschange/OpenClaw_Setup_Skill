@@ -2,10 +2,50 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![GitHub stars](https://img.shields.io/github/stars/howtimeschange/OpenClaw_Setup_Skill.svg)](https://github.com/howtimeschange/OpenClaw_Setup_Skill/stargazers)
+[![Version](https://img.shields.io/badge/version-1.1.0-blue.svg)](https://github.com/howtimeschange/OpenClaw_Setup_Skill/releases)
 
-> 一站式OpenClaw安装、配置、故障排除指南
+> 🚀 一站式OpenClaw安装、配置、故障排除指南
 >
 > 📦 安装这个skill后，Claude可以帮你一键安装和配置OpenClaw！
+
+## 🌟 核心亮点
+
+<table>
+<tr>
+<td width="50%">
+
+### 🎯 模型推荐指南
+基于**实际使用体验**的专业推荐
+
+✅ **真实数据**：实测Gemini/MiniMax性能对比
+✅ **详细对比**：速度/质量/价格/VPN全方位评估
+✅ **成本预估**：个人/团队不同场景精准预算
+✅ **优惠链接**：MiniMax Coding Plan 9折邀请码
+✅ **配置示例**：多模型共存策略
+✅ **场景推荐**：智能匹配你的需求
+
+👉 **查看详情**：[model-recommendations.md](model-recommendations.md)
+
+</td>
+<td width="50%">
+
+### ⚡ 一键安装
+对Claude说："**安装OpenClaw**"
+
+✅ 自动检测系统环境
+✅ 智能推荐最佳模型
+✅ 执行安装命令
+✅ 配置向导引导
+✅ MiniMax/iMessage/VPN提醒
+✅ 验证安装成功
+
+**就这么简单！** 🎉
+
+</td>
+</tr>
+</table>
+
+---
 
 ## 🚀 一键安装此Skill
 
@@ -46,18 +86,40 @@ Claude会自动：
 
 ## 📚 文档目录
 
-### 1. [模型推荐指南](model-recommendations.md) - 必读！⭐
-基于实际使用的模型选择建议
-- ✅ Gemini 3 Flash vs MiniMax 对比
-- ✅ 最佳性价比：MiniMax Coding Plan
-- ✅ 多模型配置策略
-- ✅ 成本预估和优惠链接
-- ✅ 个人/团队场景推荐
+### 🏆 1. [模型推荐指南](model-recommendations.md) - 必读！
 
-**适用场景**：
-- 不知道选哪个模型
-- 想要性价比最高的方案
-- 需要控制成本
+> **基于实际使用体验的专业推荐**
+
+**6大核心优势**：
+
+✅ **真实数据**
+- Gemini 3 Flash：响应0.5-2秒，体验最佳但月均$100
+- MiniMax Coding Plan：响应1-3秒，性价比王仅¥68/月
+- Qwen Coder：免费选择，适合学习测试
+
+✅ **详细对比**
+- 速度/质量/价格/VPN全方位评估
+- 5+模型实测数据对比表
+
+✅ **成本预估**
+- 个人开发者：¥68/月 vs $100/月
+- 团队使用：详细预算方案
+
+✅ **优惠链接**
+- 🎁 MiniMax Coding Plan 9折专属邀请码
+- Builder权益 + 返利特权
+
+✅ **配置示例**
+- 单模型配置
+- 多模型主备模式
+- 任务分流策略
+
+✅ **场景推荐**
+- 中国大陆用户 → MiniMax
+- 追求极致 → Gemini 3 Flash
+- 预算有限 → Qwen Coder
+
+**💡 直接问Claude**："推荐一个OpenClaw模型"
 
 ### 2. [初始化引导](getting-started.md) - 新手必读
 从零开始安装和配置OpenClaw
