@@ -46,7 +46,20 @@ Claude会自动：
 
 ## 📚 文档目录
 
-### 1. [初始化引导](getting-started.md) - 新手必读
+### 1. [模型推荐指南](model-recommendations.md) - 必读！⭐
+基于实际使用的模型选择建议
+- ✅ Gemini 3 Flash vs MiniMax 对比
+- ✅ 最佳性价比：MiniMax Coding Plan
+- ✅ 多模型配置策略
+- ✅ 成本预估和优惠链接
+- ✅ 个人/团队场景推荐
+
+**适用场景**：
+- 不知道选哪个模型
+- 想要性价比最高的方案
+- 需要控制成本
+
+### 2. [初始化引导](getting-started.md) - 新手必读
 从零开始安装和配置OpenClaw
 - ✅ 系统要求检查
 - ✅ 一键安装（3种方法）
@@ -59,7 +72,7 @@ Claude会自动：
 - 需要配置新通道
 - 初始化向导遇到问题
 
-### 2. [MiniMax 配置指南](minimax-guide.md) - 国内用户重点
+### 3. [MiniMax 配置指南](minimax-guide.md) - 国内用户重点
 MiniMax M2.1模型完整配置
 - ✅ 国内/海外版区别
 - ✅ authHeader配置详解
@@ -72,7 +85,7 @@ MiniMax M2.1模型完整配置
 - MiniMax返回401错误
 - API连接超时
 
-### 3. [快速参考手册](quick-reference.md) - 随时查阅
+### 4. [快速参考手册](quick-reference.md) - 随时查阅
 常见问题速查表
 - ✅ 错误信息速查（10+种）
 - ✅ 配置模板（5种常用场景）
@@ -85,7 +98,7 @@ MiniMax M2.1模型完整配置
 - 需要配置模板
 - 检查VPN设置
 
-### 4. [SKILL.md](SKILL.md) - 自动诊断工具
+### 5. [SKILL.md](SKILL.md) - 自动诊断工具
 Claude自动执行的诊断脚本
 - ✅ 8大常见问题自动检测
 - ✅ 配置文件自动修复
@@ -96,10 +109,13 @@ Claude自动执行的诊断脚本
 - 说"OpenClaw配置出问题了"
 - 任何OpenClaw相关错误
 
-### 5. [示例配置](example-config.json)
+### 6. [示例配置](example-config.json)
 干净的配置文件模板，可直接参考使用
 
 ## 🎯 快速导航
+
+### 不知道选哪个模型？
+👉 阅读 [模型推荐指南](model-recommendations.md) ⭐
 
 ### 我是新手，想安装OpenClaw
 👉 阅读 [初始化引导](getting-started.md)

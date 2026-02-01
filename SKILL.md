@@ -49,11 +49,38 @@ iwr -useb https://openclaw.ai/install.ps1 | iex
 openclaw onboard --install-daemon
 ```
 
-### 步骤4：配置引导
+### 步骤4：模型推荐
 
-**询问用户地理位置**：
-- 如果在中国大陆 → 推荐MiniMax + iMessage
-- 如果在海外 → 可选Google/OpenAI + 任意通道
+**重要**：先询问用户需求和预算，然后推荐模型。
+
+参考：[model-recommendations.md](model-recommendations.md)
+
+**推荐策略**：
+
+1. **中国大陆用户 + 日常开发**：
+   - 首选：**MiniMax M2.1 Coding Plan**（¥68/月）
+   - 理由：性价比高、无需VPN、速度快
+   - 优惠链接：https://platform.minimaxi.com/subscribe/coding-plan?code=6F0dF8c3oV&source=link
+
+2. **追求极致体验 + 预算充足**：
+   - 首选：**Gemini 3 Flash**
+   - 理由：速度最快、质量最好、支持多模态
+   - 需要：VPN + Google API Key
+
+3. **学习测试 + 预算有限**：
+   - 首选：**Qwen Coder**（免费）
+   - 理由：免费、国内直连
+
+**模型对比表**：
+| 模型 | 速度 | 质量 | 价格 | VPN | 推荐度 |
+|------|------|------|------|-----|--------|
+| Gemini 3 Flash | ⚡⚡⚡⚡⚡ | ⭐⭐⭐⭐⭐ | 💰💰💰 | 是 | ⭐⭐⭐⭐⭐ |
+| MiniMax M2.1 | ⚡⚡⚡⚡ | ⭐⭐⭐⭐ | 💰 | 否 | ⭐⭐⭐⭐⭐ |
+| Qwen Coder | ⚡⚡⚡ | ⭐⭐⭐⭐ | 免费 | 否 | ⭐⭐⭐⭐ |
+
+### 步骤5：配置引导
+
+**根据选择的模型提供配置指导**：
 
 **MiniMax国内版配置（重要）**：
 ```bash
@@ -83,7 +110,7 @@ open ~/.openclaw/openclaw.json
 - ⚠️ 中国大陆需要VPN
 - 查看代理配置：[quick-reference.md](quick-reference.md)
 
-### 步骤5：验证安装
+### 步骤6：验证安装
 
 ```bash
 # 检查版本
@@ -96,7 +123,7 @@ openclaw gateway status
 openclaw tui
 ```
 
-### 步骤6：后续指导
+### 步骤7：后续指导
 
 告知用户：
 - ✅ 配置文件：`~/.openclaw/openclaw.json`
@@ -106,6 +133,7 @@ openclaw tui
 
 ## 专题指南
 
+- **[模型推荐指南](model-recommendations.md)** ⭐ - Gemini/MiniMax/Qwen对比、性价比分析、优惠链接
 - **[初始化引导](getting-started.md)** - OpenClaw安装、初始化向导、通道配置完整流程
 - **[MiniMax M2.1 配置完整指南](minimax-guide.md)** - MiniMax模型配置、常见问题和故障排除
 - **[快速参考手册](quick-reference.md)** - 常见错误速查表和配置模板
