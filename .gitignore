@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Backup files
+*.backup
+*.bak
+*~
+
+# Don't commit actual API keys or tokens
+**/openclaw.json
+!example-config.json
+
+# Node modules (if any)
+node_modules/
+
+# Environment variables
+.env
+.env.local
