@@ -1,6 +1,48 @@
 # OpenClaw 配置踩坑大全
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![GitHub stars](https://img.shields.io/github/stars/howtimeschange/OpenClaw_Setup_Skill.svg)](https://github.com/howtimeschange/OpenClaw_Setup_Skill/stargazers)
+
 > 一站式OpenClaw安装、配置、故障排除指南
+>
+> 📦 安装这个skill后，Claude可以帮你一键安装和配置OpenClaw！
+
+## 🚀 一键安装此Skill
+
+```bash
+# 方法一：直接克隆（推荐）
+git clone https://github.com/howtimeschange/OpenClaw_Setup_Skill.git \
+  ~/.claude/skills/openclaw-config-troubleshooting
+
+# 方法二：使用curl下载
+curl -fsSL https://raw.githubusercontent.com/howtimeschange/OpenClaw_Setup_Skill/main/install.sh | bash
+```
+
+安装后重启Claude Code，skill会自动生效！
+
+## 🎯 使用方法
+
+安装skill后，直接对Claude说：
+
+```
+安装 OpenClaw
+```
+
+或者
+
+```
+一键安装 OpenClaw
+```
+
+Claude会自动：
+1. ✅ 检测系统环境
+2. ✅ 执行安装命令
+3. ✅ 运行初始化向导
+4. ✅ 提供配置指导（MiniMax/iMessage/VPN等）
+5. ✅ 验证安装结果
+6. ✅ 提供后续帮助
+
+就这么简单！🎉
 
 ## 📚 文档目录
 

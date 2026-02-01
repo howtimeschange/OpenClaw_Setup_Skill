@@ -1,12 +1,108 @@
 ---
 name: openclaw-config-troubleshooting
-description: OpenClaw完整配置指南和故障排除。包含安装、初始化向导、配置文件诊断和修复。当用户提到OpenClaw安装、onboard初始化、配置错误、gateway启动失败、tailscale报错、通道连接问题、MiniMax配置、VPN网络问题，或openclaw.json配置时使用。提供从安装到故障排除的完整解决方案。
+description: OpenClaw完整配置指南和故障排除。当用户说"安装OpenClaw"、"一键安装OpenClaw"、"配置OpenClaw"时，自动执行安装和配置流程。包含安装、初始化向导、配置文件诊断和修复。当用户提到OpenClaw安装、onboard初始化、配置错误、gateway启动失败、tailscale报错、通道连接问题、MiniMax配置、VPN网络问题，或openclaw.json配置时使用。提供从安装到故障排除的完整解决方案。
 allowed-tools: Read, Edit, Bash
 ---
 
 # OpenClaw配置踩坑大全
 
-快速诊断和修复OpenClaw配置文件(~/.openclaw/openclaw.json)中的常见错误。
+一键安装OpenClaw，快速诊断和修复配置错误。
+
+## 🚀 一键安装OpenClaw
+
+当用户说"安装OpenClaw"、"一键安装OpenClaw"、"帮我安装OpenClaw"时，执行以下流程：
+
+### 步骤1：检测系统环境
+
+```bash
+# 检查Node版本（需要>=22）
+node --version
+
+# 检查是否已安装OpenClaw
+which openclaw || echo "未安装OpenClaw"
+
+# 检查系统类型
+uname -s
+```
+
+### 步骤2：执行安装命令
+
+**macOS / Linux 用户（推荐）**：
+```bash
+curl -fsSL https://openclaw.ai/install.sh | bash
+```
+
+**或使用npm**：
+```bash
+npm install -g openclaw@latest
+```
+
+**Windows用户**：
+```powershell
+iwr -useb https://openclaw.ai/install.ps1 | iex
+```
+
+### 步骤3：运行初始化向导
+
+安装完成后，立即运行：
+```bash
+openclaw onboard --install-daemon
+```
+
+### 步骤4：配置引导
+
+**询问用户地理位置**：
+- 如果在中国大陆 → 推荐MiniMax + iMessage
+- 如果在海外 → 可选Google/OpenAI + 任意通道
+
+**MiniMax国内版配置（重要）**：
+```bash
+# 初始化向导后，必须手动修改配置
+open ~/.openclaw/openclaw.json
+```
+
+提醒用户修改：
+1. baseUrl改为：`https://api.minimaxi.com/anthropic`
+2. 添加：`"authHeader": true`
+
+详细步骤参考：[minimax-guide.md](minimax-guide.md)
+
+**iMessage配置**：
+```bash
+# 1. 安装imsg工具
+brew install steipete/tap/imsg
+
+# 2. 引导用户修改配置文件
+open ~/.openclaw/openclaw.json
+```
+
+提醒添加iMessage配置，详见：[getting-started.md](getting-started.md)
+
+**VPN提醒**：
+如果配置Telegram/Discord/Google，提醒：
+- ⚠️ 中国大陆需要VPN
+- 查看代理配置：[quick-reference.md](quick-reference.md)
+
+### 步骤5：验证安装
+
+```bash
+# 检查版本
+openclaw --version
+
+# 检查服务状态
+openclaw gateway status
+
+# 启动TUI测试
+openclaw tui
+```
+
+### 步骤6：后续指导
+
+告知用户：
+- ✅ 配置文件：`~/.openclaw/openclaw.json`
+- ✅ Web控制台：http://127.0.0.1:18789/
+- ✅ 遇到问题：说"OpenClaw配置有问题"
+- ✅ 查看文档：说"OpenClaw配置指南"
 
 ## 专题指南
 
